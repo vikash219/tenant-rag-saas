@@ -1,0 +1,2362 @@
+{
+  "dataset": {
+    "name": "Stanford SQuAD 2.0 dev-v2.0",
+    "source": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+    "sha256": "80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8",
+    "license": "CC BY-SA 4.0",
+    "documents": 1204,
+    "tenants": 3,
+    "tenant_assignment": "synthetic title hash modulo 3"
+  },
+  "retrieval": {
+    "n": 240,
+    "hit1": 0.7791666666666667,
+    "hit5": 0.925,
+    "foreign_passages": 0,
+    "median_ms": 2.325286000086635
+  },
+  "model": {
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "name": "qwen2.5-1.5b-instruct",
+    "llama_cpp_python": "0.3.38",
+    "temperature": 0,
+    "seed": 42
+  },
+  "generation": {
+    "retrieved_answerable": {
+      "n": 24,
+      "exact_match": 0.2916666666666667,
+      "mean_token_f1": 0.30277777777777776,
+      "abstention": 0.5,
+      "median_ms": 2107.5277390000338
+    },
+    "oracle_unanswerable": {
+      "n": 12,
+      "exact_match": 0.3333333333333333,
+      "mean_token_f1": 0.3333333333333333,
+      "abstention": 0.3333333333333333,
+      "median_ms": 2007.4972105003326
+    }
+  },
+  "retrieval_rows": [
+    {
+      "id": "57263677ec44d21400f3dc49",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 9.443199000088498,
+      "foreign_passages": 0
+    },
+    {
+      "id": "571090abb654c5140001f997",
+      "tenant": 0,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 2.0845270009886008,
+      "foreign_passages": 0
+    },
+    {
+      "id": "571153422419e3140095557e",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 0.49448199933976866,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5730b6592461fd1900a9cfcf",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.0162199998594588,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5705e63175f01819005e7724",
+      "tenant": 1,
+      "gold_hit1": false,
+      "gold_hit5": false,
+      "latency_ms": 1.5505120009038365,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5728510f4b864d1900164937",
+      "tenant": 2,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 2.2709149998263456,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5727aeac3acd2414000de98a",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.641365001181839,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57265700dd62a815002e8212",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.4376809995155782,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57264684708984140094c126",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 5.035836000388372,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57268bf9dd62a815002e890b",
+      "tenant": 1,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 0.8923229997890303,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5730035e04bcaa1900d77002",
+      "tenant": 0,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 1.545742001326289,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5728eff82ca10214002daade",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.0301460008340655,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572fc8a904bcaa1900d76d1f",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.008584999202867,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5705e63175f01819005e7720",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.9699480000999756,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57378e311c456719005744b3",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.4331929996842518,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5725c69738643c19005accbb",
+      "tenant": 0,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 0.29630200151586905,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572fbb04a23a5019007fc8f8",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.5501849995634984,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5727f7523acd2414000df110",
+      "tenant": 0,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 1.5433879998454358,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572feddda23a5019007fcb5f",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 6.337798999084043,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572647935951b619008f6eca",
+      "tenant": 2,
+      "gold_hit1": false,
+      "gold_hit5": false,
+      "latency_ms": 1.2978899994777748,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57376828c3c5551400e51ebd",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.5092749999894295,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57281edd3acd2414000df4eb",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.959604000148829,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5725cfd0271a42140099d225",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.0859699998254655,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57114e8d50c2381900b54a5b",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.6859850006294437,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57299a6f6aef051400155018",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.5329649999766843,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572941273f37b319004781af",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.241514999899664,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57269424dd62a815002e8a20",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 4.0908760001912015,
+      "foreign_passages": 0
+    },
+    {
+      "id": "570d3468b3d812140066d547",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.1320810008328408,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5725c28a271a42140099d14f",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.8795300004276214,
+      "foreign_passages": 0
+    },
+    {
+      "id": "570d4329fed7b91900d45dd8",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 0.9314260005339747,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5711651050c2381900b54acc",
+      "tenant": 0,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 2.974225999423652,
+      "foreign_passages": 0
+    },
+    {
+      "id": "571ce7f25efbb31900334e3e",
+      "tenant": 2,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 1.446606998797506,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572750e8dd62a815002e9af3",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 0.873648999913712,
+      "foreign_passages": 0
+    },
+    {
+      "id": "570961aa200fba1400367f16",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.727610999296303,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57264a0ef1498d1400e8db43",
+      "tenant": 0,
+      "gold_hit1": false,
+      "gold_hit5": false,
+      "latency_ms": 4.141953999351244,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5728ec6a4b864d19001650ab",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.509334000729723,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572ffd75b2c2fd14005686e9",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.8565569991769735,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57115f652419e314009555bc",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.5625380003475584,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5728d63c4b864d1900164f1b",
+      "tenant": 2,
+      "gold_hit1": false,
+      "gold_hit5": false,
+      "latency_ms": 1.2745759995596018,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5729fb003f37b31900478629",
+      "tenant": 1,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 3.111923000687966,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572686ac5951b619008f75ad",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.6585180003166897,
+      "foreign_passages": 0
+    },
+    {
+      "id": "571c91c8dd7acb1400e4c10a",
+      "tenant": 2,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 2.3533579987997655,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57274d9bf1498d1400e8f5f9",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.022947001227294,
+      "foreign_passages": 0
+    },
+    {
+      "id": "571135b8a58dae1900cd6d0e",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.2503319998795632,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572648ed5951b619008f6f06",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.0450979993474903,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572a1a5c6aef051400155286",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.3741069999232423,
+      "foreign_passages": 0
+    },
+    {
+      "id": "571c83f3dd7acb1400e4c0db",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.8152539996663108,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572869b84b864d19001649b1",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 6.406378999599838,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57335fcad058e614000b5974",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.4130140011257026,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57297781af94a219006aa4a7",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 4.624379000233603,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572751b4708984140094dc1b",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 4.0965179996419465,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57274beff1498d1400e8f5e7",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.214674999981071,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5728e5224b864d1900165035",
+      "tenant": 2,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 1.9701940000231843,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57332b66d058e614000b575b",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 13.815431999319117,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5711623e50c2381900b54aba",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 6.3154230010695755,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57293e221d046914007791d7",
+      "tenant": 1,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 10.93996000054176,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57094ca7efce8f15003a7dd9",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 5.245140000624815,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57300f8504bcaa1900d770d5",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.1617410002363613,
+      "foreign_passages": 0
+    },
+    {
+      "id": "571c8539dd7acb1400e4c0e4",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.2692569998762337,
+      "foreign_passages": 0
+    },
+    {
+      "id": "573004bf947a6a140053cf57",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.011095001056674,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572881704b864d1900164a52",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 0.35849800042342395,
+      "foreign_passages": 0
+    },
+    {
+      "id": "571163172419e314009555e9",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.8137420011044014,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57286bb84b864d19001649c8",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.183772001444595,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572fd6aa04bcaa1900d76da3",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 5.335118999937549,
+      "foreign_passages": 0
+    },
+    {
+      "id": "570d4c3bfed7b91900d45e31",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.3424079990945756,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572f6a0ba23a5019007fc5eb",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.614906999951927,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57335fcad058e614000b5971",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.5648880002554506,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5725ca4389a1e219009abeb4",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 4.224578000503243,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5705e33f52bb891400689650",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.8985699989571003,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57300bf504bcaa1900d77088",
+      "tenant": 1,
+      "gold_hit1": false,
+      "gold_hit5": false,
+      "latency_ms": 1.6727990005165339,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572a0bebaf94a219006aa772",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.7626920000329847,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572669a9dd62a815002e8418",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 27.321532999849296,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5728170d3acd2414000df445",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.4812110006896546,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572f60f4947a6a140053c8ee",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.9252099995792378,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57379ed81c456719005744d5",
+      "tenant": 2,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 1.3692739994439762,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5737a25ac3c5551400e51f53",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.7675270014005946,
+      "foreign_passages": 0
+    },
+    {
+      "id": "56e16182e3433e1400422e28",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 5.45492200035369,
+      "foreign_passages": 0
+    },
+    {
+      "id": "56e1b169cd28a01900c67a75",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.5122500008146744,
+      "foreign_passages": 0
+    },
+    {
+      "id": "56de49a8cffd8e1900b4b7a9",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.6438149996247375,
+      "foreign_passages": 0
+    },
+    {
+      "id": "573007fab2c2fd140056876e",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.2810430000390625,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5733ef47d058e614000b662d",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 4.876262000834686,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57115bf350c2381900b54a96",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.1659590001945617,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572fc043a23a5019007fc961",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.8390290010283934,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57274beff1498d1400e8f5e5",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 4.023332001452218,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572fbfa504bcaa1900d76c76",
+      "tenant": 0,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 2.4088619993563043,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57373a9fc3c5551400e51e7d",
+      "tenant": 2,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 1.521817999673658,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57306797396df919000960f0",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.38436099991668,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572a12381d0469140077972b",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.8399709988443647,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5727c55bff5b5019007d94d0",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 4.556386000331258,
+      "foreign_passages": 0
+    },
+    {
+      "id": "573362b94776f41900660978",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.7525670013565104,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57274eca5951b619008f8801",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 14.091254999584635,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572fc043a23a5019007fc95e",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.636110001025372,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572683f95951b619008f7526",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.775009001401486,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5726e3c4dd62a815002e9407",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.1966660006000893,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57264845f1498d1400e8db0c",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.5723939997988055,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57107a3ea58dae1900cd69de",
+      "tenant": 0,
+      "gold_hit1": false,
+      "gold_hit5": false,
+      "latency_ms": 2.1866169990971684,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572fadcbb2c2fd140056832c",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.2441850014729425,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572fdb17b2c2fd1400568521",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 5.857111000295845,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572ff35f947a6a140053ce68",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 7.717849000982824,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57264a74708984140094c18f",
+      "tenant": 2,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 2.637317998960498,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57107d73b654c5140001f91e",
+      "tenant": 0,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 2.9420860009850003,
+      "foreign_passages": 0
+    },
+    {
+      "id": "573766251c45671900574471",
+      "tenant": 2,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 4.326298001615214,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57264865dd62a815002e8064",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 4.83589900068182,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57339ad74776f41900660e8a",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 8.302041000206373,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572fb059947a6a140053cb81",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.7982029985432746,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572faf74b2c2fd1400568347",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.9382049995328998,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57286bb84b864d19001649ca",
+      "tenant": 1,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 1.341121000223211,
+      "foreign_passages": 0
+    },
+    {
+      "id": "56e1ee4de3433e1400423210",
+      "tenant": 0,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 3.7140330005058786,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5726f48df1498d1400e8f0db",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.5959610011341283,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572987e46aef051400154fa6",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 4.176357999313041,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57293d116aef051400154bca",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.751605999743333,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5725f2c838643c19005aceed",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 0.3847879997920245,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57275409708984140094dc37",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.147393999621272,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5725ec8289a1e219009ac0b2",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.029127999980119,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57113639a58dae1900cd6d1b",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.0867850000504404,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57284618ff5b5019007da0a9",
+      "tenant": 2,
+      "gold_hit1": false,
+      "gold_hit5": false,
+      "latency_ms": 2.944325000498793,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572673f5708984140094c69d",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.9329200006031897,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57268220f1498d1400e8e216",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 4.142374000366544,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5729edd56aef051400155112",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.966582000226481,
+      "foreign_passages": 0
+    },
+    {
+      "id": "570d529fb3d812140066d6bd",
+      "tenant": 2,
+      "gold_hit1": false,
+      "gold_hit5": false,
+      "latency_ms": 2.6714410014392342,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5733dab4d058e614000b6409",
+      "tenant": 1,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 2.6091050003742566,
+      "foreign_passages": 0
+    },
+    {
+      "id": "570d529fb3d812140066d6be",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 4.207816000416642,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5726db5add62a815002e92d7",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.7081720015994506,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572faf74b2c2fd1400568348",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.9869299996789778,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572a12381d0469140077972e",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.3348340000666212,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572695285951b619008f774b",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.8990659993723966,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572ffa79a23a5019007fcbec",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.4152889998513274,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5725f6e138643c19005acf1a",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.7940899999521207,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5725f7cd38643c19005acf24",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 4.372764000436291,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572863c72ca10214002da2d4",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.891697000246495,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5728facd4b864d1900165174",
+      "tenant": 2,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 1.7620060007175198,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572f64ccb2c2fd14005680b7",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.1249820001685293,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5737a5931c456719005744eb",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.411972998539568,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57267947f1498d1400e8e0ed",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.5694360008637886,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57283f014b864d19001647e8",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.0408649997989414,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572634a789a1e219009ac56f",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.8719099989539245,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57111380a58dae1900cd6bd6",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.4998259998246795,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57274712708984140094dbad",
+      "tenant": 2,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 2.2930250015633646,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57339c16d058e614000b5ec5",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 4.28769599966472,
+      "foreign_passages": 0
+    },
+    {
+      "id": "573755afc3c5551400e51eb5",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 13.721720000830828,
+      "foreign_passages": 0
+    },
+    {
+      "id": "56e1f10ee3433e1400423225",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.7646809992584167,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57265746dd62a815002e8218",
+      "tenant": 0,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 1.2869800011685584,
+      "foreign_passages": 0
+    },
+    {
+      "id": "571a52cb4faf5e1900b8a969",
+      "tenant": 2,
+      "gold_hit1": false,
+      "gold_hit5": false,
+      "latency_ms": 1.657329999943613,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572827fc3acd2414000df5be",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.6017470006772783,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572a064a3f37b3190047865d",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.562788999057375,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57332b66d058e614000b575c",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.8100100007577566,
+      "foreign_passages": 0
+    },
+    {
+      "id": "571136b8a58dae1900cd6d23",
+      "tenant": 0,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 1.9001740001840517,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5727ec062ca10214002d99b8",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 0.7742829984636046,
+      "foreign_passages": 0
+    },
+    {
+      "id": "56e1a38de3433e1400423060",
+      "tenant": 0,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 2.3124819999793544,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57264a0ef1498d1400e8db40",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.2199289996933658,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572f64ccb2c2fd14005680b9",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.679516999705811,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5726d8bd708984140094d35b",
+      "tenant": 0,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 2.138167001248803,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5730035e04bcaa1900d77005",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.2167939987411955,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572821274b864d1900164511",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.3895710002980195,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5733a32bd058e614000b5f36",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.530780000597588,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57293c246aef051400154bb9",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.5077970003621886,
+      "foreign_passages": 0
+    },
+    {
+      "id": "56de15104396321400ee25b7",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.7944760006212164,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5726f0e35951b619008f82f7",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.7321300001640338,
+      "foreign_passages": 0
+    },
+    {
+      "id": "573330444776f41900660758",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.254629000366549,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5727f05b4b864d1900164069",
+      "tenant": 0,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 2.453946000969154,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5726581fdd62a815002e823b",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.7962040003330912,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572821274b864d1900164514",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.9326239998918027,
+      "foreign_passages": 0
+    },
+    {
+      "id": "573085ea8ab72b1400f9c54d",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.2874210005975328,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57286951ff5b5019007da20f",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.5175049995596055,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57060cc352bb891400689811",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.2965920015849406,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5725cc38ec44d21400f3d5bd",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.2665509988873964,
+      "foreign_passages": 0
+    },
+    {
+      "id": "571112ada58dae1900cd6bd0",
+      "tenant": 0,
+      "gold_hit1": false,
+      "gold_hit5": false,
+      "latency_ms": 2.537622000090778,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572883a33acd2414000dfa7a",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.2685949990991503,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5728455bff5b5019007da079",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.136633998816251,
+      "foreign_passages": 0
+    },
+    {
+      "id": "56de49a8cffd8e1900b4b7a7",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.8212010001880117,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57097d63ed30961900e841ff",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.765212000871543,
+      "foreign_passages": 0
+    },
+    {
+      "id": "56e1c7e2cd28a01900c67b75",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 4.29532999987714,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5725b76389a1e219009abd4d",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 5.046886000855011,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572ffc0f947a6a140053cef0",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.024384000833379,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572fd47fa23a5019007fca56",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 4.15997799973411,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572843304b864d190016484b",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.7681670015008422,
+      "foreign_passages": 0
+    },
+    {
+      "id": "570d4606b3d812140066d619",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.6452069998631487,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572ffabf04bcaa1900d76fa2",
+      "tenant": 0,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 4.363146999821765,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572f59b4a23a5019007fc58b",
+      "tenant": 1,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 2.472981999744661,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5726559edd62a815002e81ca",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.8910369999503018,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572a07fc6aef0514001551df",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 4.566826000882429,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57265bdfdd62a815002e82a0",
+      "tenant": 0,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 3.7284129994077375,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572ffb02b2c2fd14005686b8",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 4.1385759996046545,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5709686c200fba1400367f78",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.4181190001399955,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5727515f708984140094dc14",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.093924000291736,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572a0c541d046914007796f4",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.1629530001519015,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5726e985dd62a815002e94dc",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.6050880005641375,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5728d9403acd2414000e001d",
+      "tenant": 2,
+      "gold_hit1": false,
+      "gold_hit5": false,
+      "latency_ms": 1.6036710003390908,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57097c8fed30961900e841f6",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.434575000530458,
+      "foreign_passages": 0
+    },
+    {
+      "id": "573009a004bcaa1900d77051",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.2649129987257766,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5733fd66d058e614000b6736",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.577986999312998,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572a03086aef0514001551a5",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.8758070004405454,
+      "foreign_passages": 0
+    },
+    {
+      "id": "571c8539dd7acb1400e4c0e2",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 0.3810399994108593,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57286fa83acd2414000df9e6",
+      "tenant": 1,
+      "gold_hit1": false,
+      "gold_hit5": false,
+      "latency_ms": 1.8091830006596865,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5733ea04d058e614000b6598",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.994103000673931,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572659535951b619008f703f",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.9459689992800122,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57113639a58dae1900cd6d1c",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.5497799999575363,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5725f190ec44d21400f3d76f",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.7501630009064684,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5728e3c33acd2414000e0132",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.0932229999743868,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5730a951069b531400832216",
+      "tenant": 2,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 4.4093720007367665,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57106185b654c5140001f8db",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.105306000885321,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57293bc91d0469140077919b",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.1184299985179678,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5726378238643c19005ad315",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.8993110010778764,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572fcd86947a6a140053ccda",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.8034940003417432,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57274e975951b619008f87fa",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.1785270002728794,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57097c8fed30961900e841f4",
+      "tenant": 1,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 1.824322000175016,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57373d0cc3c5551400e51e89",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 3.054505999898538,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5725bad5271a42140099d0c0",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.0262279995222343,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57340549d058e614000b67df",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.7450240011385176,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5726e08e5951b619008f8110",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.155960000891355,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572ffb02b2c2fd14005686b9",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.7379959992686054,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57335fcad058e614000b5972",
+      "tenant": 0,
+      "gold_hit1": false,
+      "gold_hit5": false,
+      "latency_ms": 1.229363000675221,
+      "foreign_passages": 0
+    },
+    {
+      "id": "56e1dc62cd28a01900c67bcc",
+      "tenant": 0,
+      "gold_hit1": false,
+      "gold_hit5": false,
+      "latency_ms": 2.48500499947113,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57340d124776f419006617c2",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.442299999325769,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572751b4708984140094dc1f",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.3875980002922006,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57274712708984140094dbb0",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.4237639989005402,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57263c78ec44d21400f3dc7b",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.6289969989884412,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5727478cf1498d1400e8f59e",
+      "tenant": 2,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 1.6967440005828394,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5729f799af94a219006aa707",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.477239000654663,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5733f5f24776f419006615c3",
+      "tenant": 1,
+      "gold_hit1": false,
+      "gold_hit5": false,
+      "latency_ms": 0.9892140005831607,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57263ea0271a42140099d7c6",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 0.42530400060059037,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5730069004bcaa1900d77031",
+      "tenant": 1,
+      "gold_hit1": false,
+      "gold_hit5": true,
+      "latency_ms": 1.5748969999549445,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5730a314069b5314008321ef",
+      "tenant": 2,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.5609709989803378,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5711163bb654c5140001fb15",
+      "tenant": 0,
+      "gold_hit1": false,
+      "gold_hit5": false,
+      "latency_ms": 1.8697859995882027,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57287e512ca10214002da3fa",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.6278450002573663,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5726f7715951b619008f838f",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.9456980007817037,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5725b33f6a3fe71400b89530",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.0591189986589598,
+      "foreign_passages": 0
+    },
+    {
+      "id": "57265746dd62a815002e8219",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.3157380001066485,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572655e5f1498d1400e8dc62",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.2814689998776885,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5705f09e75f01819005e77a4",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.0370490001369035,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5728f6446aef0514001548e4",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.0669639998232014,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5733d68ed058e614000b637f",
+      "tenant": 1,
+      "gold_hit1": false,
+      "gold_hit5": false,
+      "latency_ms": 1.4613049988838611,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5733314e4776f4190066076b",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.8595580004330259,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5729f69caf94a219006aa6f9",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.9232910001155687,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572f57c704bcaa1900d76871",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.290992000780534,
+      "foreign_passages": 0
+    },
+    {
+      "id": "5705eb3375f01819005e7767",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.804073999664979,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572691bedd62a815002e89df",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 2.0642099989345297,
+      "foreign_passages": 0
+    },
+    {
+      "id": "56dde27d9a695914005b9652",
+      "tenant": 2,
+      "gold_hit1": false,
+      "gold_hit5": false,
+      "latency_ms": 1.8209249992651166,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572647d0708984140094c14c",
+      "tenant": 0,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.911885001391056,
+      "foreign_passages": 0
+    },
+    {
+      "id": "572656e4dd62a815002e81fd",
+      "tenant": 1,
+      "gold_hit1": true,
+      "gold_hit5": true,
+      "latency_ms": 1.405560999046429,
+      "foreign_passages": 0
+    }
+  ],
+  "generation_rows": [
+    {
+      "id": "57263677ec44d21400f3dc49",
+      "tenant": 0,
+      "group": "retrieved_answerable",
+      "exact_match": true,
+      "token_f1": 1.0,
+      "abstained": false,
+      "citation_count": 1,
+      "latency_ms": 3164.127145000748,
+      "answer_sha256": "20b7966ea12213c4c0ffcd251cc9560f66c8d249388fccd47eabce2e10835bd0"
+    },
+    {
+      "id": "571090abb654c5140001f997",
+      "tenant": 0,
+      "group": "retrieved_answerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": true,
+      "citation_count": 0,
+      "latency_ms": 3158.9370390011027,
+      "answer_sha256": "6c05d6fcb09ba6ead9ef5898122c567351c896d8b174494582ec72499dd509fd"
+    },
+    {
+      "id": "571153422419e3140095557e",
+      "tenant": 0,
+      "group": "retrieved_answerable",
+      "exact_match": true,
+      "token_f1": 1.0,
+      "abstained": false,
+      "citation_count": 1,
+      "latency_ms": 2600.1960769990546,
+      "answer_sha256": "aa2153ef40827bc2ba05771291cd33f28ad68c50f6cdeaeaa0f044d71b0a6cc0"
+    },
+    {
+      "id": "5730b6592461fd1900a9cfcf",
+      "tenant": 2,
+      "group": "retrieved_answerable",
+      "exact_match": true,
+      "token_f1": 1.0,
+      "abstained": false,
+      "citation_count": 1,
+      "latency_ms": 2367.386465000891,
+      "answer_sha256": "b242a424cdd2b434ac334460d61558f5ed677d6af7b2f3fd75f9f57a104afc3e"
+    },
+    {
+      "id": "5705e63175f01819005e7724",
+      "tenant": 1,
+      "group": "retrieved_answerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": true,
+      "citation_count": 0,
+      "latency_ms": 1321.4089270004479,
+      "answer_sha256": "6c05d6fcb09ba6ead9ef5898122c567351c896d8b174494582ec72499dd509fd"
+    },
+    {
+      "id": "5728510f4b864d1900164937",
+      "tenant": 2,
+      "group": "retrieved_answerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": true,
+      "citation_count": 0,
+      "latency_ms": 1762.7760029990895,
+      "answer_sha256": "6c05d6fcb09ba6ead9ef5898122c567351c896d8b174494582ec72499dd509fd"
+    },
+    {
+      "id": "5727aeac3acd2414000de98a",
+      "tenant": 2,
+      "group": "retrieved_answerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": false,
+      "citation_count": 1,
+      "latency_ms": 1815.8017949990608,
+      "answer_sha256": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3"
+    },
+    {
+      "id": "57265700dd62a815002e8212",
+      "tenant": 2,
+      "group": "retrieved_answerable",
+      "exact_match": true,
+      "token_f1": 1.0,
+      "abstained": false,
+      "citation_count": 1,
+      "latency_ms": 2134.959834000256,
+      "answer_sha256": "451b01cbb6bdda2450c47423173e5655a3760dd6b130d95005d3b14600f21173"
+    },
+    {
+      "id": "57264684708984140094c126",
+      "tenant": 2,
+      "group": "retrieved_answerable",
+      "exact_match": false,
+      "token_f1": 0.26666666666666666,
+      "abstained": false,
+      "citation_count": 1,
+      "latency_ms": 2689.204289999907,
+      "answer_sha256": "3697ee27487531317deeeb7844961324e6935292a4c719e6fa6f5191ecc92a9a"
+    },
+    {
+      "id": "57268bf9dd62a815002e890b",
+      "tenant": 1,
+      "group": "retrieved_answerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": true,
+      "citation_count": 0,
+      "latency_ms": 3613.5272390001774,
+      "answer_sha256": "6c05d6fcb09ba6ead9ef5898122c567351c896d8b174494582ec72499dd509fd"
+    },
+    {
+      "id": "5730035e04bcaa1900d77002",
+      "tenant": 0,
+      "group": "retrieved_answerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": true,
+      "citation_count": 0,
+      "latency_ms": 2427.8989309987082,
+      "answer_sha256": "6c05d6fcb09ba6ead9ef5898122c567351c896d8b174494582ec72499dd509fd"
+    },
+    {
+      "id": "5728eff82ca10214002daade",
+      "tenant": 1,
+      "group": "retrieved_answerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": false,
+      "citation_count": 1,
+      "latency_ms": 1474.9178540005232,
+      "answer_sha256": "ed805d5e93a80d0cca01c64aeb4e4e142e931c3e76b617779f9975f11f22f525"
+    },
+    {
+      "id": "572fc8a904bcaa1900d76d1f",
+      "tenant": 0,
+      "group": "retrieved_answerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": false,
+      "citation_count": 1,
+      "latency_ms": 1234.4888749994425,
+      "answer_sha256": "d92c5b6d1ceb47a1ebf46e57e52fda871a74f6457ea9fe040bd4944cf862fa29"
+    },
+    {
+      "id": "5705e63175f01819005e7720",
+      "tenant": 1,
+      "group": "retrieved_answerable",
+      "exact_match": true,
+      "token_f1": 1.0,
+      "abstained": false,
+      "citation_count": 1,
+      "latency_ms": 1210.1582619998226,
+      "answer_sha256": "cad0535decc38b248b40e7aef9a1cfd91ce386fa5c46f05ea622649e7faf18fb"
+    },
+    {
+      "id": "57378e311c456719005744b3",
+      "tenant": 2,
+      "group": "retrieved_answerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": true,
+      "citation_count": 0,
+      "latency_ms": 2141.986586000712,
+      "answer_sha256": "6c05d6fcb09ba6ead9ef5898122c567351c896d8b174494582ec72499dd509fd"
+    },
+    {
+      "id": "5725c69738643c19005accbb",
+      "tenant": 0,
+      "group": "retrieved_answerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": true,
+      "citation_count": 0,
+      "latency_ms": 3410.474794998663,
+      "answer_sha256": "6c05d6fcb09ba6ead9ef5898122c567351c896d8b174494582ec72499dd509fd"
+    },
+    {
+      "id": "572fbb04a23a5019007fc8f8",
+      "tenant": 0,
+      "group": "retrieved_answerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": true,
+      "citation_count": 0,
+      "latency_ms": 2080.0956439998117,
+      "answer_sha256": "6c05d6fcb09ba6ead9ef5898122c567351c896d8b174494582ec72499dd509fd"
+    },
+    {
+      "id": "5727f7523acd2414000df110",
+      "tenant": 0,
+      "group": "retrieved_answerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": false,
+      "citation_count": 1,
+      "latency_ms": 1966.9724619998306,
+      "answer_sha256": "18d4e170765cc48842d847de1d0545a2e379e9c87b2af2a6f761681309939ce5"
+    },
+    {
+      "id": "572feddda23a5019007fcb5f",
+      "tenant": 1,
+      "group": "retrieved_answerable",
+      "exact_match": true,
+      "token_f1": 1.0,
+      "abstained": false,
+      "citation_count": 1,
+      "latency_ms": 1620.2468249994126,
+      "answer_sha256": "a369bdc3011e12730bae09f0121957ea29ea71a38cd9f839aca641519d5d5b73"
+    },
+    {
+      "id": "572647935951b619008f6eca",
+      "tenant": 2,
+      "group": "retrieved_answerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": true,
+      "citation_count": 0,
+      "latency_ms": 1711.1674520001543,
+      "answer_sha256": "6c05d6fcb09ba6ead9ef5898122c567351c896d8b174494582ec72499dd509fd"
+    },
+    {
+      "id": "57376828c3c5551400e51ebd",
+      "tenant": 2,
+      "group": "retrieved_answerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": true,
+      "citation_count": 0,
+      "latency_ms": 3147.2768010007712,
+      "answer_sha256": "6c05d6fcb09ba6ead9ef5898122c567351c896d8b174494582ec72499dd509fd"
+    },
+    {
+      "id": "57281edd3acd2414000df4eb",
+      "tenant": 0,
+      "group": "retrieved_answerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": true,
+      "citation_count": 0,
+      "latency_ms": 3970.252115999756,
+      "answer_sha256": "6c05d6fcb09ba6ead9ef5898122c567351c896d8b174494582ec72499dd509fd"
+    },
+    {
+      "id": "5725cfd0271a42140099d225",
+      "tenant": 1,
+      "group": "retrieved_answerable",
+      "exact_match": true,
+      "token_f1": 1.0,
+      "abstained": false,
+      "citation_count": 1,
+      "latency_ms": 1810.5182420003985,
+      "answer_sha256": "3f613c55d57f95fe15534edae86f6863d67d2df186eb6721cd70a037b03cf7fa"
+    },
+    {
+      "id": "57114e8d50c2381900b54a5b",
+      "tenant": 0,
+      "group": "retrieved_answerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": true,
+      "citation_count": 0,
+      "latency_ms": 1936.6754990005575,
+      "answer_sha256": "6c05d6fcb09ba6ead9ef5898122c567351c896d8b174494582ec72499dd509fd"
+    },
+    {
+      "id": "5ad25f29d7d075001a428f60",
+      "tenant": 0,
+      "group": "oracle_unanswerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": false,
+      "citation_count": 1,
+      "latency_ms": 1710.1612789992942,
+      "answer_sha256": "83fd50567008629e9f027bf40ca84c9ae1aba6970833d65c411bdd571aff8f22"
+    },
+    {
+      "id": "5a25fa34c93d92001a400370",
+      "tenant": 0,
+      "group": "oracle_unanswerable",
+      "exact_match": true,
+      "token_f1": 1.0,
+      "abstained": true,
+      "citation_count": 0,
+      "latency_ms": 1742.1921360000852,
+      "answer_sha256": "6c05d6fcb09ba6ead9ef5898122c567351c896d8b174494582ec72499dd509fd"
+    },
+    {
+      "id": "5a6659d3846392001a1e1b0f",
+      "tenant": 2,
+      "group": "oracle_unanswerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": false,
+      "citation_count": 1,
+      "latency_ms": 2710.194766999848,
+      "answer_sha256": "21835f93461c5e41244a6f7d0c3c03b017bbbdf2d1cb18f4823d4100429c1e13"
+    },
+    {
+      "id": "5ad24e85d7d075001a428c52",
+      "tenant": 0,
+      "group": "oracle_unanswerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": false,
+      "citation_count": 1,
+      "latency_ms": 1973.7990440007707,
+      "answer_sha256": "59e58e91941c4290a0801803dce4d119f83581bc112276d2efe0cc0f2fe888dc"
+    },
+    {
+      "id": "5ad4d55f5b96ef001a10a278",
+      "tenant": 0,
+      "group": "oracle_unanswerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": false,
+      "citation_count": 1,
+      "latency_ms": 1583.2333769994875,
+      "answer_sha256": "10f7be076b724f49f570491882077e00c13c685ee5a2387cc6e20d9e4b9d297b"
+    },
+    {
+      "id": "5a0c99fcf5590b0018dab4a8",
+      "tenant": 1,
+      "group": "oracle_unanswerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": false,
+      "citation_count": 1,
+      "latency_ms": 2041.1953769998945,
+      "answer_sha256": "ddf74783a6568c47ff2cc7906d8bc06f320c17db02cc7ea0a95ccea39247327e"
+    },
+    {
+      "id": "5a836273e60761001a2eb640",
+      "tenant": 0,
+      "group": "oracle_unanswerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": false,
+      "citation_count": 1,
+      "latency_ms": 2625.673394999467,
+      "answer_sha256": "7791a27c9c09d1678b9dc90242c62cca91552b3ed6b3d370b81d2de352c17950"
+    },
+    {
+      "id": "5acff73377cf76001a68668c",
+      "tenant": 2,
+      "group": "oracle_unanswerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": false,
+      "citation_count": 1,
+      "latency_ms": 1314.3738500002655,
+      "answer_sha256": "09efcd530769d0627ead2e26026a6ddf82e0e54c01b3ebcef299f1cdbcab1c96"
+    },
+    {
+      "id": "5ad4bdbd5b96ef001a109edc",
+      "tenant": 0,
+      "group": "oracle_unanswerable",
+      "exact_match": true,
+      "token_f1": 1.0,
+      "abstained": true,
+      "citation_count": 0,
+      "latency_ms": 3945.644366000124,
+      "answer_sha256": "6c05d6fcb09ba6ead9ef5898122c567351c896d8b174494582ec72499dd509fd"
+    },
+    {
+      "id": "5a0c7fb2f5590b0018dab446",
+      "tenant": 1,
+      "group": "oracle_unanswerable",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "abstained": false,
+      "citation_count": 1,
+      "latency_ms": 1628.003568001077,
+      "answer_sha256": "a429b4816764f8a4ae0d5b4b2e3686aa27140bd6cab7a6b9aa20ea0ac79f7a17"
+    },
+    {
+      "id": "5a592c9d3e1742001a15cfd7",
+      "tenant": 1,
+      "group": "oracle_unanswerable",
+      "exact_match": true,
+      "token_f1": 1.0,
+      "abstained": true,
+      "citation_count": 0,
+      "latency_ms": 2570.176855999307,
+      "answer_sha256": "6c05d6fcb09ba6ead9ef5898122c567351c896d8b174494582ec72499dd509fd"
+    },
+    {
+      "id": "5a1c60f0b4fb5d0018714611",
+      "tenant": 0,
+      "group": "oracle_unanswerable",
+      "exact_match": true,
+      "token_f1": 1.0,
+      "abstained": true,
+      "citation_count": 0,
+      "latency_ms": 2167.9167799993593,
+      "answer_sha256": "6c05d6fcb09ba6ead9ef5898122c567351c896d8b174494582ec72499dd509fd"
+    }
+  ],
+  "limitations": "Synthetic tenant partition of public articles; no real customer data. Passage retrieval is measured across all 240 answerable cases; actual generation pilot 24 retrieved answerable and 12 oracle unanswerable cases (not full corpus unanswerable test). Literal source gate does not guarantee semantic accuracy."
+}
